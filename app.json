@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "MeuAppMotorista",
+    "slug": "meuappmotorista",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon_dashboard.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon_dashboard.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon_dashboard.png",
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
